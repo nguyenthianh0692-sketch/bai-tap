@@ -1,0 +1,30 @@
+# Cấu hình Cloudflare Workers cho web app Bài tập
+# Cô chỉ cần sửa 3 chỗ có chữ "DIEN_..." / "gmail-cua-co" bên dưới.
+
+name = "bai-tap-phan-dinh-phung"
+main = "worker/index.js"
+compatibility_date = "2025-09-01"
+
+# Trang web (giao diện) nằm trong thư mục public/
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# Cơ sở dữ liệu D1 — dán Database ID lấy từ trang Cloudflare vào đây
+[[d1_databases]]
+binding = "DB"
+database_name = "bai-tap-db"
+database_id = "DIEN_DATABASE_ID_VAO_DAY"
+
+[vars]
+# Mã Client ID tạo trong Google Cloud (dạng ....apps.googleusercontent.com)
+GOOGLE_CLIENT_ID = "DIEN_CLIENT_ID_VAO_DAY.apps.googleusercontent.com"
+# Gmail của cô — tài khoản này có quyền giáo viên (nhiều Gmail thì ngăn bằng dấu phẩy)
+ADMIN_EMAIL = "gmail-cua-co@gmail.com"
+SCHOOL_NAME = "THCS Phan Đình Phùng"
+
+# (Không bắt buộc) Lưu ảnh trên Cloudflare R2 thay vì trong D1.
+# Bật R2 trong trang Cloudflare, tạo bucket "bai-tap-media", rồi bỏ dấu # ở 3 dòng dưới.
+# [[r2_buckets]]
+# binding = "MEDIA"
+# bucket_name = "bai-tap-media"

@@ -1,0 +1,15 @@
+{
+  "name": "bai-tap-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Web app bài tập tự chấm điểm cho học sinh — THCS Phan Đình Phùng",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test --no-warnings tests/*.test.js"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

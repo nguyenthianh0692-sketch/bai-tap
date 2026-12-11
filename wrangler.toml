@@ -14,13 +14,13 @@ binding = "ASSETS"
 [[d1_databases]]
 binding = "DB"
 database_name = "bai-tap-db"
-database_id = "DIEN_DATABASE_ID_VAO_DAY"
+database_id = "05679569-42bf-4ba2-8564-b22eea99fd8d"
 
 [vars]
 # Mã Client ID tạo trong Google Cloud (dạng ....apps.googleusercontent.com)
-GOOGLE_CLIENT_ID = "DIEN_CLIENT_ID_VAO_DAY.apps.googleusercontent.com"
+GOOGLE_CLIENT_ID = "301200307363-fpg9fr0npo107q8a52dnervs6cjiqb7u.apps.googleusercontent.com"
 # Gmail của cô — tài khoản này có quyền giáo viên (nhiều Gmail thì ngăn bằng dấu phẩy)
-ADMIN_EMAIL = "gmail-cua-co@gmail.com"
+ADMIN_EMAIL = "nguyenthianh0692@gmail.com"
 SCHOOL_NAME = "THCS Phan Đình Phùng"
 
 # (Không bắt buộc) Lưu ảnh trên Cloudflare R2 thay vì trong D1.
